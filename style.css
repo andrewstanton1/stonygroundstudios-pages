@@ -685,6 +685,19 @@ p {
   background: #14110F;
 }
 
+.poster-frame {
+  width: min(320px, 100%);
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 28px 60px rgba(30, 27, 24, 0.18), 0 4px 14px rgba(30, 27, 24, 0.08);
+}
+
+.poster-frame img {
+  width: 100%;
+  display: block;
+}
+
 /* Feature Cards */
 .features-grid {
   display: grid;
