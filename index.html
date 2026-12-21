@@ -3,268 +3,259 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Stony Ground Studios — Independent mobile apps with a human touch. Thoughtful design, strong privacy defaults, and warm illustrated style." />
+  <meta name="description" content="Stony Ground Studios — Independent iOS apps rooted in craft, privacy, and everyday human connection." />
   <title>Stony Ground Studios — Independent Mobile Apps</title>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="brand">
-        <h1>Stony Ground Studios</h1>
-      </div>
-      <nav class="cta">
-        <a class="btn secondary" href="terms.html">Terms</a>
-        <a class="btn secondary" href="privacy.html">Privacy</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#1E1B18" />
+          <ellipse cx="32" cy="46" rx="20" ry="7" fill="#D9D0C1" />
+          <ellipse cx="32" cy="34" rx="14" ry="6" fill="#C45B3E" />
+          <ellipse cx="32" cy="22" rx="8.5" ry="4.5" fill="#F6F3EC" />
+        </svg>
+        <span>Stony Ground Studios</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="#apps">Apps</a>
+        <a class="nav-link" href="#principles">Philosophy</a>
+        <a class="nav-link" href="privacy.html">Privacy</a>
+        <a class="nav-link" href="terms.html">Terms</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <section class="company-hero">
-      <div class="hero-content">
-        <div class="hero-text">
-          <h2 class="hero-title">Independent mobile apps with a human touch</h2>
-          <p class="hero-subtitle">Thoughtful design, strong privacy defaults, and a warm illustrated style that puts people first.</p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#our-apps">Explore Our Apps</a>
+  <main>
+    <!-- Hero -->
+    <section class="studio-hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              Independent iOS Studio
+            </span>
+            <h1>Thoughtful apps <em>rooted</em> in real life.</h1>
+            <p class="hero-lead">
+              Stony Ground Studios builds calm, private software for iPhone and Apple Watch—crafted with tactile design, strong on-device privacy, and zero noise.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#apps">Explore Our Apps</a>
+              <a class="btn btn-outline" href="mailto:support@stonygroundstudios.com">Say Hello</a>
+            </div>
           </div>
+
+          <aside class="studio-deck" aria-label="Studio catalog">
+            <div class="deck-label">
+              <span>Current Catalog</span>
+              <span>iOS &amp; watchOS</span>
+            </div>
+
+            <a class="deck-app" href="sipus.html">
+              <img src="assets/app-logo.png" alt="SipUs app icon" />
+              <div class="deck-app-meta">
+                <div class="deck-app-top">
+                  <h3>SipUs</h3>
+                  <span class="badge badge-live">Live</span>
+                </div>
+                <p>Water, caffeine &amp; drink nutrition tracker</p>
+              </div>
+            </a>
+
+            <a class="deck-app" href="kinship.html">
+              <img src="assets/kinship-icon.png" alt="Kinship app icon" />
+              <div class="deck-app-meta">
+                <div class="deck-app-top">
+                  <h3>Kinship</h3>
+                  <span class="badge badge-soon">Coming Soon</span>
+                </div>
+                <p>Private relationship &amp; memory companion</p>
+              </div>
+            </a>
+
+            <p class="deck-footnote">
+              Every app is built local-first—no accounts, no ad SDKs, and no third-party tracking.
+            </p>
+          </aside>
         </div>
-        <div class="hero-visual">
-          <div class="app-showcase">
-            <!-- Minimalist floating water effect -->
-            <div class="floating-icon">
-              <img src="assets/app-logo.png" alt="SipUs app icon" class="app-icon"/>
-              <div class="water-reflection" aria-hidden="true"></div>
-              <div class="ripple-effect" aria-hidden="true">
-                <div class="ripple-ring"></div>
-                <div class="ripple-ring"></div>
-                <div class="ripple-ring"></div>
+      </div>
+    </section>
+
+    <!-- Apps -->
+    <section id="apps" class="section section-divider">
+      <div class="wrap">
+        <div class="section-header">
+          <span class="section-kicker">Our Apps</span>
+          <h2>Crafted for daily rituals</h2>
+          <p>Small, focused tools designed to quietly support your health and relationships.</p>
+        </div>
+
+        <div class="apps-grid">
+          <!-- SipUs -->
+          <article class="app-card">
+            <div>
+              <div class="app-card-top">
+                <div class="app-card-icon">
+                  <img src="assets/app-logo.png" alt="SipUs app icon" />
+                </div>
+                <span class="badge badge-live">Live on App Store</span>
+              </div>
+              <h3>SipUs</h3>
+              <p class="app-tagline sage">Water, caffeine &amp; drink nutrition tracker</p>
+              <p class="app-desc">
+                Track more than just water. Log coffee, tea, electrolytes, sugar, and daily hydration across iPhone and Apple Watch with warm steppe artwork, smart reminders, and local-only storage.
+              </p>
+              <div class="tag-row">
+                <span class="tag">iPhone &amp; Watch</span>
+                <span class="tag">Apple Health</span>
+                <span class="tag">Local-First</span>
               </div>
             </div>
+            <div class="app-actions">
+              <a class="btn btn-primary" href="sipus.html">Explore SipUs</a>
+              <a class="btn btn-outline" href="https://apps.apple.com/app/id6755955244" target="_blank" rel="noopener">App Store</a>
+            </div>
+          </article>
+
+          <!-- Kinship -->
+          <article class="app-card">
+            <div>
+              <div class="app-card-top">
+                <div class="app-card-icon">
+                  <img src="assets/kinship-icon.png" alt="Kinship app icon" />
+                </div>
+                <span class="badge badge-soon">Coming Soon</span>
+              </div>
+              <h3>Kinship</h3>
+              <p class="app-tagline">Private relationship &amp; memory companion</p>
+              <p class="app-desc">
+                Stay close to the people who matter with gentle catch-up cadences, pinned memory notes, post-hangout and dating reflections, and glanceable Home Screen widgets—100% private and on-device.
+              </p>
+              <div class="tag-row">
+                <span class="tag">iOS</span>
+                <span class="tag">Widgets</span>
+                <span class="tag">Private iCloud</span>
+              </div>
+            </div>
+            <div class="app-actions">
+              <a class="btn btn-accent" href="kinship.html">Explore Kinship</a>
+              <a class="btn btn-outline" href="kinship-privacy.html">Privacy Policy</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Principles -->
+    <section id="principles" class="section section-divider">
+      <div class="wrap">
+        <div class="section-header">
+          <span class="section-kicker">Philosophy</span>
+          <h2>How we build software</h2>
+          <p>Three quiet rules behind every release from Stony Ground Studios.</p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle">
+            <span class="principle-num">01</span>
+            <h3>Built to last</h3>
+            <p>Native Swift and SwiftUI from the ground up. Fast, calm interfaces that feel right at home on iOS instead of chasing short-lived trends.</p>
+          </div>
+          <div class="principle">
+            <span class="principle-num">02</span>
+            <h3>Private by default</h3>
+            <p>Your habits, notes, and relationships aren't a business model. Everything stays on your device, with zero analytics or ad trackers.</p>
+          </div>
+          <div class="principle">
+            <span class="principle-num">03</span>
+            <h3>Made for humans</h3>
+            <p>Warm copy, gentle nudges instead of guilt streaks, and details that make opening an app feel like a breath of fresh air.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Values Section -->
-    <section class="values-section">
-      <div class="section-header">
-        <h3>What we believe in</h3>
-        <p>Our approach to building apps that matter</p>
-      </div>
-      <div class="values-wrap">
-        <div class="values-grid">
-          <div class="value-card">
-            <div class="value-icon">🎨</div>
-            <h4>Thoughtful Design</h4>
-            <p>Every pixel and interaction is crafted with care. We believe beautiful design should be accessible to everyone.</p>
+    <!-- About -->
+    <section class="section section-tight">
+      <div class="wrap">
+        <div class="about-band">
+          <div>
+            <span class="section-kicker">About the Studio</span>
+            <h2>Independent, unhurried, and self-funded.</h2>
+            <p>
+              Stony Ground Studios is a one-person indie studio founded by Andrew Stanton. We build personal utilities for everyday life—taking the time to sweat the typography, animations, and edge cases that big apps leave behind.
+            </p>
+            <p>
+              Have a question, bug report, or idea? Every email to <a href="mailto:support@stonygroundstudios.com" style="color: var(--accent); font-weight: 600;">support@stonygroundstudios.com</a> goes straight to the developer.
+            </p>
           </div>
-          <div class="value-card">
-            <div class="value-icon">🔒</div>
-            <h4>Privacy First</h4>
-            <p>Your data belongs to you. We build with strong privacy defaults and on-device processing whenever possible.</p>
-          </div>
-          <div class="value-card">
-            <div class="value-icon">🤝</div>
-            <h4>Human Touch</h4>
-            <p>Warm illustrations, thoughtful copy, and features that feel like they were made by someone who cares.</p>
+
+          <div class="stats-stack">
+            <div class="stat-item">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">On-device privacy</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">0</span>
+              <span class="stat-label">Ad or tracking SDKs</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">1</span>
+              <span class="stat-label">Independent maker</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
+  </main>
 
-    <!-- Apps Section -->
-    <section id="our-apps" class="apps-section">
-      <div class="section-header">
-        <h3>Our Apps</h3>
-        <p>Carefully crafted experiences for everyday life</p>
-      </div>
-      <div class="apps-grid">
-        <div class="app-card featured">
-          <div class="app-header">
-            <div class="app-icon">
-              <img src="assets/app-logo.png" alt="SipUs icon">
-            </div>
-            <div class="app-badge">Latest</div>
-          </div>
-          <div class="app-content">
-            <h4>SipUs</h4>
-            <p class="app-tagline">Your hydration companion</p>
-            <p class="app-description">Stay hydrated with intelligent reminders, track your progress over time, and build healthy drinking habits with personalized recommendations. Features comprehensive analytics, multi-language support, and complete privacy with local data storage.</p>
-            <div class="app-features">
-              <span class="feature-tag">iOS</span>
-              <span class="feature-tag">Privacy</span>
-              <span class="feature-tag">Health</span>
-            </div>
-          </div>
-          <div class="app-actions">
-            <a class="btn btn-primary" href="sipus.html">Learn More</a>
-            <a class="btn btn-outline" href="https://apps.apple.com/app/id6755955244" target="_blank" rel="noopener">App Store</a>
-          </div>
-        </div>
-        
-        <div class="app-card featured">
-          <div class="app-header">
-            <div class="app-icon">
-              <img src="assets/kinship-icon.png" alt="Kinship icon">
-            </div>
-            <div class="app-badge">Coming Soon</div>
-          </div>
-          <div class="app-content">
-            <h4>Kinship</h4>
-            <p class="app-tagline">Your private relationship &amp; memory companion</p>
-            <p class="app-description">Stay close to the people who matter with gentle catch-up cadences, pinned memory notes, post-hangout &amp; dating reflections, and Home Screen widgets—100% private and on-device.</p>
-            <div class="app-features">
-              <span class="feature-tag">iOS</span>
-              <span class="feature-tag">Privacy</span>
-              <span class="feature-tag">Relationships</span>
-            </div>
-          </div>
-          <div class="app-actions">
-            <a class="btn btn-primary" href="kinship.html">Learn More</a>
-            <a class="btn btn-outline" href="kinship-privacy.html">Privacy Policy</a>
-          </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-title">Stony Ground Studios</div>
+          <p>Independent mobile apps rooted in craft, privacy, and human connection.</p>
         </div>
 
-        <div class="app-card coming-soon">
-          <div class="app-header">
-            <div class="app-icon placeholder">
-              <div class="placeholder-icon">🚀</div>
-            </div>
-            <div class="app-badge">Coming Soon</div>
-          </div>
-          <div class="app-content">
-            <h4>More Apps</h4>
-            <p class="app-tagline">Something new is brewing</p>
-            <p class="app-description">We're working on more thoughtful apps that put people first. Stay tuned for updates.</p>
-            <div class="app-features">
-              <span class="feature-tag">iOS</span>
-              <span class="feature-tag">Privacy</span>
-              <span class="feature-tag">Design</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about">
-      <div class="about-grid">
-        <div>
-          <h2>About Stony Ground Studios</h2>
-          <p class="lead">
-            We're a small, independent studio focused on creating mobile apps that make a difference.
-            Our apps are built with care, designed for privacy, and crafted to bring joy to everyday tasks.
-          </p>
-          <p class="lead">
-            Every app we build reflects our values: thoughtful design, strong privacy defaults,
-            and a human touch that makes technology feel more personal.
-          </p>
-        </div>
-
-        <div class="stats">
-          <div class="stat-pill">
-            <div class="value">100%</div>
-            <div class="label">Privacy Focused</div>
-          </div>
-          <div class="stat-pill">
-            <div class="value">∞</div>
-            <div class="label">Care & Attention</div>
-          </div>
-          <div class="stat-pill">
-            <div class="value">1</div>
-            <div class="label">Small Team</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <div class="footer-grid">
-          <div class="footer-col">
-            <h4>Stony Ground Studios</h4>
-            <p>Independent mobile apps with a human touch.</p>
-          </div>
-
-          <div class="footer-col">
-            <h4>Apps</h4>
+        <div class="footer-col">
+          <h4>Apps</h4>
+          <div class="footer-links">
             <a href="sipus.html">SipUs</a>
             <a href="kinship.html">Kinship</a>
           </div>
+        </div>
 
-          <div class="footer-col">
-            <h4>Legal</h4>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <div class="footer-links">
             <a href="privacy.html">Privacy Policy</a>
+            <a href="kinship-privacy.html">Kinship Privacy</a>
             <a href="terms.html">Terms of Service</a>
           </div>
+        </div>
 
-          <div class="footer-col">
-            <h4>Contact</h4>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-links">
             <a href="mailto:support@stonygroundstudios.com">support@stonygroundstudios.com</a>
-            <a href="https://stonygroundstudios.com">Stony Ground Studios</a>
+            <a href="https://stonygroundstudios.com">stonygroundstudios.com</a>
           </div>
         </div>
-
-        <div class="footer-bottom">
-          <span>© 2026 Stony Ground Studios. All rights reserved.</span>
-        </div>
       </div>
-    </footer>
-  </div>
 
-  <script>
-    // Smooth scrolling for anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          // Get the target's position
-          const targetPosition = target.offsetTop;
-          
-          if (window.innerWidth <= 768) {
-            // For mobile, scroll to the very top of the section
-            window.scrollTo({
-              top: targetPosition + 60, // Positive offset to scroll down more
-              behavior: 'smooth'
-            });
-          } else {
-            // For desktop, scroll to the very top of the section
-            window.scrollTo({
-              top: targetPosition + 100, // Positive offset to scroll down more
-              behavior: 'smooth'
-            });
-          }
-        }
-      });
-    });
-
-    // Simple fade-in animation on scroll
-    const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-        }
-      });
-    }, observerOptions);
-
-    // Observe sections
-    document.querySelectorAll('.values-section, .apps-section, .about-section').forEach(section => {
-      section.style.opacity = '0';
-      section.style.transform = 'translateY(20px)';
-      section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-      observer.observe(section);
-    });
-  </script>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Stony Ground Studios. All rights reserved.</span>
+        <span>Crafted natively for Apple platforms.</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

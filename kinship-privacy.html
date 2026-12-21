@@ -2,95 +2,87 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kinship — Privacy Policy</title>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <style>
-    :root {
-      --bg: #faf8f5;
-      --card: #ffffff;
-      --text: #1f1c18;
-      --muted: #6b635b;
-      --accent: #e06d53;
-      --border: #ebe5dc;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #14110f;
-        --card: #1e1916;
-        --text: #f5f1ec;
-        --muted: #a69c92;
-        --accent: #f08368;
-        --border: #2e2722;
-      }
-    }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 40px 20px;
-    }
-    main {
-      max-width: 680px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 36px 32px;
-    }
-    .back-nav {
-      margin-bottom: 20px;
-      font-size: 0.92rem;
-    }
-    .back-nav a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .back-nav a:hover {
-      text-decoration: underline;
-    }
-    h1 { margin-top: 0; font-size: 1.9rem; letter-spacing: -0.02em; }
-    h2 { margin-top: 28px; font-size: 1.15rem; color: var(--accent); }
-    p, li { color: var(--text); }
-    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
-    ul { padding-left: 20px; }
-    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Kinship Privacy Policy — Stony Ground Studios" />
+  <title>Kinship Privacy Policy — Stony Ground Studios</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main>
-    <div class="back-nav">
-      <a href="kinship.html">&larr; Back to Kinship</a> &middot; <a href="index.html">Stony Ground Studios</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#1E1B18" />
+          <ellipse cx="32" cy="46" rx="20" ry="7" fill="#D9D0C1" />
+          <ellipse cx="32" cy="34" rx="14" ry="6" fill="#C45B3E" />
+          <ellipse cx="32" cy="22" rx="8.5" ry="4.5" fill="#F6F3EC" />
+        </svg>
+        <span>Stony Ground Studios</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="sipus.html">SipUs</a>
+        <a class="nav-link" href="kinship.html">Kinship</a>
+        <a class="nav-link" href="terms.html">Terms</a>
+      </nav>
     </div>
+  </header>
 
-    <h1>Kinship Privacy Policy</h1>
-    <p class="meta">Effective Date: December 2026 &middot; Developer: Andrew Stanton (Stony Ground Studios)</p>
+  <main class="doc-wrap">
+    <a class="doc-back" href="kinship.html">&larr; Back to Kinship</a>
 
-    <p><strong>Short version:</strong> Kinship does not collect, sell, share, or transmit your personal data to the developer or any third party. Everything you enter or connect stays on your device — and, if you opt in, your own private iCloud database.</p>
+    <article class="doc-card">
+      <h1>Kinship Privacy Policy</h1>
+      <p class="doc-meta">Effective Date: December 2026 &middot; Developer: Andrew Stanton (Stony Ground Studios)</p>
 
-    <h2>1. Data Stored on Your Device</h2>
-    <p>When you use Kinship, the following information is stored locally on your device using Apple's SwiftData framework:</p>
-    <ul>
-      <li><strong>Contacts (Optional):</strong> Names, birthdays, thumbnails, and phone/email handles you choose to import from Apple Contacts (read-only).</li>
-      <li><strong>Calendar (Optional):</strong> Shared event dates and titles used to power "Before you meet" and post-event reflections (read-only).</li>
-      <li><strong>User-Entered Data:</strong> Catch-up logs, private memory notes, "Remember about them" details, city tags, feelings/moods, groups, and follow-up reminders.</li>
-    </ul>
+      <div class="doc-summary">
+        <strong>Short version:</strong> Kinship does not collect, sell, share, or transmit your personal data to the developer or any third party. Everything you enter or connect stays on your device—and, if you opt in, your own private iCloud database.
+      </div>
 
-    <h2>2. Optional iCloud Sync</h2>
-    <p>iCloud Sync is off by default. If you turn it on in Settings, Kinship mirrors your records to your own app-private CloudKit database inside your Apple ID's iCloud account. Neither the developer nor any third party can read or access this container.</p>
+      <section class="doc-section">
+        <h2>1. Data Stored on Your Device</h2>
+        <p>When you use Kinship, the following information is stored locally on your device using Apple's SwiftData framework:</p>
+        <ul>
+          <li><strong>Contacts (Optional):</strong> Names, birthdays, thumbnails, and phone/email handles you choose to import from Apple Contacts (read-only).</li>
+          <li><strong>Calendar (Optional):</strong> Shared event dates and titles used to power &ldquo;Before you meet&rdquo; and post-event reflections (read-only).</li>
+          <li><strong>User-Entered Data:</strong> Catch-up logs, private memory notes, &ldquo;Remember about them&rdquo; details, city tags, feelings/moods, groups, and follow-up reminders.</li>
+        </ul>
+      </section>
 
-    <h2>3. No Analytics, No Ads, No Third-Party SDKs</h2>
-    <p>Kinship contains zero third-party analytics, tracking, advertising, or crash-reporting SDKs. Kinship does not track you across apps or websites.</p>
+      <section class="doc-section">
+        <h2>2. Optional iCloud Sync</h2>
+        <p>iCloud Sync is off by default. If you turn it on in Settings, Kinship mirrors your records to your own app-private CloudKit database inside your Apple ID's iCloud account. Neither the developer nor any third party can read or access this container.</p>
+      </section>
 
-    <h2>4. Data Deletion</h2>
-    <p>You can delete any individual person or wipe all Kinship data immediately from <strong>Settings &rarr; Delete all Kinship data</strong>. If iCloud Sync is enabled, deletion propagates to your private iCloud database as well.</p>
+      <section class="doc-section">
+        <h2>3. No Analytics, No Ads, No Third-Party SDKs</h2>
+        <p>Kinship contains zero third-party analytics, tracking, advertising, or crash-reporting SDKs. Kinship does not track you across apps or websites.</p>
+      </section>
 
-    <h2>5. Contact &amp; Support</h2>
-    <p>Questions or support requests? Email <a href="mailto:support@stonygroundstudios.com" style="color: var(--accent);">support@stonygroundstudios.com</a>.</p>
+      <section class="doc-section">
+        <h2>4. Data Deletion</h2>
+        <p>You can delete any individual person or wipe all Kinship data immediately from <strong>Settings &rarr; Delete all Kinship data</strong>. If iCloud Sync is enabled, deletion propagates to your private iCloud database as well.</p>
+      </section>
 
-    <footer>&copy; 2026 Stony Ground Studios. All rights reserved.</footer>
+      <section class="doc-section">
+        <h2>5. Contact &amp; Support</h2>
+        <p>Questions or support requests? Email <a href="mailto:support@stonygroundstudios.com">support@stonygroundstudios.com</a>.</p>
+      </section>
+    </article>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 Stony Ground Studios. All rights reserved.</span>
+        <span><a href="kinship.html">Kinship</a> &middot; <a href="index.html">Studio Home</a> &middot; <a href="terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

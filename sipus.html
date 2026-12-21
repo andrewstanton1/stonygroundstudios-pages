@@ -4,319 +4,294 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="SipUs is a privacy-first water, caffeine, and drink nutrition tracker for iPhone and Apple Watch. Track hydration, coffee, sugar, and electrolytes with zero accounts." />
-  <title>SipUs – Water, Caffeine &amp; Drink Nutrition Tracker for iPhone</title>
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="style.css">
+  <title>SipUs — Water, Caffeine &amp; Drink Nutrition Tracker | Stony Ground Studios</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body class="sipus-page">
-  <div class="wrap">
-    <header>
-      <div class="brand">
-        <a href="index.html" class="brand">
-          <h1>Stony Ground Studios</h1>
-        </a>
-      </div>
-      <nav class="cta">
-        <a class="btn secondary" href="terms.html">Terms</a>
-        <a class="btn secondary" href="privacy.html">Privacy</a>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#1E1B18" />
+          <ellipse cx="32" cy="46" rx="20" ry="7" fill="#D9D0C1" />
+          <ellipse cx="32" cy="34" rx="14" ry="6" fill="#C45B3E" />
+          <ellipse cx="32" cy="22" rx="8.5" ry="4.5" fill="#F6F3EC" />
+        </svg>
+        <span>Stony Ground Studios</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="sipus.html">SipUs</a>
+        <a class="nav-link" href="kinship.html">Kinship</a>
+        <a class="nav-link" href="privacy.html">Privacy</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <section class="hero-section">
-      <div class="hero-content">
-        <div class="hero-text">
-          <h2 class="hero-title">SipUs 💧 — Water, Caffeine &amp; Drink Nutrition Tracker</h2>
-          <p class="hero-subtitle">Track more than just water. Log coffee, tea, electrolytes, sugar, and daily hydration across iPhone &amp; Apple Watch—100% private, no accounts required.</p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="https://apps.apple.com/app/id6755955244" onclick="openAppStore('6755955244'); return false;" target="_blank" rel="noopener">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 8px;">
-                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-              </svg>
-              Download on the App Store
-            </a>
+  <main>
+    <!-- Hero -->
+    <section class="app-hero">
+      <div class="wrap">
+        <div class="app-hero-grid">
+          <div>
+            <div class="app-identity">
+              <img src="assets/app-logo.png" alt="SipUs app icon" />
+              <span class="eyebrow">
+                <span class="eyebrow-dot sage"></span>
+                iPhone &amp; Apple Watch
+              </span>
+            </div>
+            <h1>Water, caffeine &amp; drink nutrition, tracked effortlessly.</h1>
+            <p class="hero-lead">
+              Track more than just water. Log coffee, tea, electrolytes, sugar, and daily hydration across iPhone and Apple Watch—100% private, with zero accounts required.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://apps.apple.com/app/id6755955244" onclick="openAppStore('6755955244'); return false;" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                </svg>
+                Download on the App Store
+              </a>
+              <a class="btn btn-outline" href="#pricing">View Pricing</a>
+            </div>
           </div>
-        </div>
-        <div class="hero-image">
-          <div class="phone-mockup">
-            <video id="demo-video" src="assets/sipus.mp4" class="app-screenshot" muted playsinline autoplay loop preload="auto">
-          <img src="assets/today.png" alt="SipUs app screenshot" class="app-screenshot">
-        </video>
-        <div id="video-loading" class="video-loading" style="display: none;">
-          <div class="loading-droplet"></div>
-          <div class="loading-text">Loading demo...</div>
-        </div>
+
+          <div class="phone-stage">
+            <div class="phone-frame">
+              <video id="demo-video" src="assets/sipus.mp4" poster="assets/today.png" muted playsinline autoplay loop preload="auto">
+                <img src="assets/today.png" alt="SipUs Today screen" />
+              </video>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="features-section">
-      <div class="section-header">
-        <h3>Everything you drink, tracked effortlessly</h3>
-        <p>From daily water goals to caffeine limits and sugar budgets</p>
-      </div>
-      <div class="features-wrap">
+    <!-- Features -->
+    <section class="section section-divider">
+      <div class="wrap">
+        <div class="section-header">
+          <span class="section-kicker">Features</span>
+          <h2>Everything you drink, in one calm view</h2>
+          <p>From daily water goals to caffeine limits and sugar budgets.</p>
+        </div>
+
         <div class="features-grid">
           <div class="feature-card">
             <div class="feature-icon">☕</div>
-            <h4>15+ Drinks &amp; Nutrition Wheel</h4>
+            <h3>15+ Drinks &amp; Nutrition Wheel</h3>
             <p>Track water, coffee, espresso, tea, electrolytes, juice, and more—with daily calories, sugar, caffeine, and sodium budgets.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">⌚</div>
-            <h4>Apple Watch &amp; Widgets</h4>
+            <h3>Apple Watch &amp; Widgets</h3>
             <p>Check your progress ring on Home &amp; Lock Screen widgets, and log sips right from your wrist with SipUs Pro.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">📊</div>
-            <h4>Hydration &amp; Nutrition Insights</h4>
+            <h3>Hydration &amp; Nutrition Insights</h3>
             <p>Spot daily, weekly, monthly, and yearly trends alongside personalized goals based on your weight, climate, and activity.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">🔔</div>
-            <h4>Smart Reminders &amp; Night Motivation</h4>
+            <h3>Smart Reminders</h3>
             <p>Get 3 free daily water reminders with quick-add actions, or unlock unlimited schedules and streak motivation with Pro.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">🌍</div>
-            <h4>8 Languages &amp; Steppe Artwork</h4>
+            <h3>8 Languages &amp; Steppe Artwork</h3>
             <p>Featuring time-of-day Mongolian steppe artwork, Apple Health two-way sync, mL/fl oz, and 8 built-in languages.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">🔒</div>
-            <h4>Privacy by Default</h4>
+            <h3>Privacy by Default</h3>
             <p>Your data stays on your device with Core Data. No accounts. No tracking. No ads. No cloud copies.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Screenshots Section -->
-    <section class="screenshots-section">
-      <div class="section-header">
-        <h3>See SipUs in action</h3>
-        <p>A calm, intuitive interface for daily use</p>
-      </div>
-      <div class="screenshots-grid">
-        <div class="screenshot-card today-card">
-                      <img src="assets/today.png" alt="Today screen with progress ring">
-          <h4>Today View</h4>
-          <p>Track progress with a clear ring and quick-add buttons.</p>
+    <!-- Screenshots -->
+    <section class="section section-divider">
+      <div class="wrap">
+        <div class="section-header centered">
+          <span class="section-kicker">Screenshots</span>
+          <h2>See SipUs in action</h2>
+          <p>A calm, intuitive interface designed for everyday use.</p>
         </div>
-        <div class="screenshot-card history-card">
-                      <img src="assets/history.png" alt="History charts">
-          <h4>History & Analytics</h4>
-          <p>Explore charts and insights to spot your patterns.</p>
+
+        <div class="shots-grid two-col">
+          <article class="shot-card">
+            <img src="assets/today.png" alt="SipUs Today screen with progress ring" />
+            <div>
+              <h3>Today View</h3>
+              <p>Track progress with a clear ring and quick-add buttons.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <img src="assets/history.png" alt="SipUs History and analytics charts" />
+            <div>
+              <h3>History &amp; Analytics</h3>
+              <p>Explore charts and insights to spot your daily hydration patterns.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Pricing Section -->
-    <section class="pricing-section section">
-      <div class="section-header">
-        <h3>Simple, transparent pricing</h3>
-        <p>Water tracking is free forever. Try SipUs Pro free for 3 days.</p>
-      </div>
-      <div class="pricing-wrap">
+    <!-- Pricing -->
+    <section id="pricing" class="section section-divider">
+      <div class="wrap">
+        <div class="section-header centered">
+          <span class="section-kicker">Pricing</span>
+          <h2>Simple, transparent pricing</h2>
+          <p>Water tracking is free forever. Try SipUs Pro free for 3 days.</p>
+        </div>
+
         <div class="pricing-grid">
           <div class="plan-card">
-            <div class="plan-header">
-              <h4>Free Forever</h4>
+            <div>
+              <h3>Free Forever</h3>
               <div class="plan-price">$0</div>
-              <div class="plan-sub">no account required</div>
+              <div class="plan-sub">No account required</div>
+              <ul class="plan-list">
+                <li>Unlimited water tracking</li>
+                <li>Up to 3 daily reminders</li>
+                <li>Today &amp; 7-day history</li>
+                <li>Home &amp; Lock Screen widgets</li>
+              </ul>
             </div>
-            <ul class="plan-features">
-              <li>Unlimited water tracking</li>
-              <li>Up to 3 daily reminders</li>
-              <li>Today &amp; 7-day history</li>
-              <li>Home &amp; Lock Screen widgets</li>
-            </ul>
-            <div class="plan-cta">
-              <a class="btn btn-outline" href="https://apps.apple.com/app/id6755955244" onclick="openAppStore('6755955244'); return false;" target="_blank" rel="noopener">Download Free</a>
-            </div>
+            <a class="btn btn-outline" href="https://apps.apple.com/app/id6755955244" onclick="openAppStore('6755955244'); return false;" target="_blank" rel="noopener">Download Free</a>
           </div>
 
-          <div class="plan-card most-popular">
-            <div class="pricing-badge">Best Value • Save 33%</div>
-            <div class="plan-header">
-              <h4>Pro Annual</h4>
+          <div class="plan-card featured">
+            <div>
+              <span class="plan-pill">Best Value &middot; Save 33%</span>
+              <h3>Pro Annual</h3>
               <div class="plan-price">$7.99</div>
-              <div class="plan-sub">per year • 3-day free trial</div>
+              <div class="plan-sub">per year &middot; 3-day free trial</div>
+              <ul class="plan-list">
+                <li>All 15+ drinks &amp; nutrition tracking</li>
+                <li>Caffeine, sugar &amp; electrolyte budgets</li>
+                <li>Apple Watch quick logging</li>
+                <li>30D, 3M &amp; 1Y history + unlimited reminders</li>
+              </ul>
             </div>
-            <ul class="plan-features">
-              <li>All 15+ drinks &amp; nutrition tracking</li>
-              <li>Caffeine, sugar &amp; electrolyte budgets</li>
-              <li>Apple Watch quick logging</li>
-              <li>30D, 3M &amp; 1Y history + unlimited reminders</li>
-            </ul>
-            <div class="plan-cta">
-              <a class="btn btn-primary" href="https://apps.apple.com/app/id6755955244" onclick="openAppStore('6755955244'); return false;" target="_blank" rel="noopener">Start 3-Day Free Trial</a>
-            </div>
+            <a class="btn btn-accent" href="https://apps.apple.com/app/id6755955244" onclick="openAppStore('6755955244'); return false;" target="_blank" rel="noopener">Start 3-Day Free Trial</a>
           </div>
 
           <div class="plan-card">
-            <div class="plan-header">
-              <h4>Pro Monthly</h4>
+            <div>
+              <h3>Pro Monthly</h3>
               <div class="plan-price">$0.99</div>
-              <div class="plan-sub">per month • 3-day free trial</div>
+              <div class="plan-sub">per month &middot; 3-day free trial</div>
+              <ul class="plan-list">
+                <li>Everything in Pro Annual</li>
+                <li>Flexible monthly billing</li>
+                <li>Cancel anytime in Settings</li>
+                <li>Privacy-first, no ads</li>
+              </ul>
             </div>
-            <ul class="plan-features">
-              <li>Everything in Pro Annual</li>
-              <li>Flexible monthly billing</li>
-              <li>Cancel anytime in Settings</li>
-              <li>Privacy-first, no ads</li>
-            </ul>
-            <div class="plan-cta">
-              <a class="btn btn-outline" href="https://apps.apple.com/app/id6755955244" onclick="openAppStore('6755955244'); return false;" target="_blank" rel="noopener">Start Monthly Trial</a>
-            </div>
+            <a class="btn btn-outline" href="https://apps.apple.com/app/id6755955244" onclick="openAppStore('6755955244'); return false;" target="_blank" rel="noopener">Start Monthly Trial</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials-section">
-      <div class="section-header">
-        <h3>What people are saying</h3>
-        <p>Real notes from users building better hydration habits</p>
-      </div>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="testimonial-content">
-            <p>"The interface is beautiful and the reminders make it easy to stay on track."</p>
-          </div>
-          <div class="testimonial-author">
-            <div class="stars">★★★★★</div>
-            <div class="author-info">
-              <strong>Sarah M.</strong>
-              <span>App Store Review</span>
-            </div>
-          </div>
+    <!-- Testimonials -->
+    <section class="section section-divider">
+      <div class="wrap">
+        <div class="section-header centered">
+          <span class="section-kicker">Reviews</span>
+          <h2>What people are saying</h2>
+          <p>Notes from users building better daily hydration habits.</p>
         </div>
-        
-        <div class="testimonial-card">
-          <div class="testimonial-content">
-            <p>"All data stays on my device, and the Mongolian artwork is genuinely charming."</p>
-          </div>
-          <div class="testimonial-author">
-            <div class="stars">★★★★★</div>
-            <div class="author-info">
-              <strong>Michael R.</strong>
-              <span>App Store Review</span>
+
+        <div class="quotes-grid">
+          <article class="quote-card">
+            <p>&ldquo;The interface is beautiful and the reminders make it easy to stay on track.&rdquo;</p>
+            <div class="quote-meta">
+              <span><strong>Sarah M.</strong> &middot; App Store</span>
+              <span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </div>
-          </div>
-        </div>
-        
-        <div class="testimonial-card">
-          <div class="testimonial-content">
-            <p>"The progress rings and streaks are motivating. I've never been this consistent."</p>
-          </div>
-          <div class="testimonial-author">
-            <div class="stars">★★★★★</div>
-            <div class="author-info">
-              <strong>Emma L.</strong>
-              <span>App Store Review</span>
+          </article>
+
+          <article class="quote-card">
+            <p>&ldquo;All data stays on my device, and the Mongolian artwork is genuinely charming.&rdquo;</p>
+            <div class="quote-meta">
+              <span><strong>Michael R.</strong> &middot; App Store</span>
+              <span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             </div>
-          </div>
+          </article>
+
+          <article class="quote-card">
+            <p>&ldquo;The progress rings and streaks are motivating. I've never been this consistent.&rdquo;</p>
+            <div class="quote-meta">
+              <span><strong>Emma L.</strong> &middot; App Store</span>
+              <span class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <div class="footer-grid">
-          <div class="footer-col">
-            <h4>SipUs</h4>
-            <p>Your hydration companion—simple, private, and encouraging.</p>
-          </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-title">SipUs</div>
+          <p>Your hydration companion—simple, private, and encouraging.</p>
+        </div>
 
-          <div class="footer-col">
-            <h4>Legal</h4>
-            <div class="footer-links">
-              <a href="privacy.html">Privacy Policy</a>
-              <a href="terms.html">Terms of Service</a>
-            </div>
-          </div>
-
-          <div class="footer-col">
-            <h4>Contact</h4>
-            <div class="footer-links">
-              <a href="mailto:support@stonygroundstudios.com">support@stonygroundstudios.com</a>
-              <a href="index.html">Stony Ground Studios</a>
-            </div>
+        <div class="footer-col">
+          <h4>Apps</h4>
+          <div class="footer-links">
+            <a href="sipus.html">SipUs</a>
+            <a href="kinship.html">Kinship</a>
           </div>
         </div>
 
-        <div class="footer-bottom">
-          <span>© 2026 Stony Ground Studios. All rights reserved.</span>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <div class="footer-links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms of Service</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="mailto:support@stonygroundstudios.com">support@stonygroundstudios.com</a>
+            <a href="index.html">Stony Ground Studios</a>
+          </div>
         </div>
       </div>
-    </footer>
-  </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Stony Ground Studios. All rights reserved.</span>
+        <span><a href="index.html">Back to Studio Home</a></span>
+      </div>
+    </div>
+  </footer>
 
   <script>
-    // Smooth scrolling for anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({
-            behavior: 'smooth',
-            block: 'start'
-          });
-        }
-      });
-    });
-
-    // Simple fade-in animation on scroll
-    const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-        }
-      });
-    }, observerOptions);
-
-    // Observe all sections for animation
-    document.querySelectorAll('.features-section, .screenshots-section, .pricing-section, .testimonials-section').forEach(section => {
-      section.style.opacity = '0';
-      section.style.transform = 'translateY(20px)';
-      section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-      observer.observe(section);
-    });
-    
-    // Video loading animation - bulletproof version
-    const demoVideo = document.getElementById('demo-video');
-    const videoLoading = document.getElementById('video-loading');
-    if (demoVideo) {
-      demoVideo.addEventListener('loadeddata', () => { if (videoLoading) videoLoading.style.display = 'none'; });
-      demoVideo.addEventListener('waiting', () => { if (videoLoading) videoLoading.style.display = 'block'; });
-      demoVideo.addEventListener('playing', () => { if (videoLoading) videoLoading.style.display = 'none'; });
-    }
-
-    // Open App Store helper: try the itms-apps scheme first, then fall back to HTTPS
     function openAppStore(appId) {
       var itms = 'itms-apps://apps.apple.com/app/id' + appId;
       var https = 'https://apps.apple.com/app/id' + appId;
       var now = Date.now();
-      // Attempt direct App Store open
       window.location = itms;
-      // If the scheme fails (e.g., desktop browser or blocked), fall back to HTTPS
       setTimeout(function() {
         if (Date.now() - now < 1500) window.location = https;
       }, 800);
     }
-
   </script>
 </body>
 </html>
