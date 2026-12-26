@@ -42,8 +42,8 @@
             <div class="app-identity">
               <img src="assets/kinship-icon.png" alt="Kinship app icon" />
               <span class="eyebrow">
-                <span class="eyebrow-dot"></span>
-                Coming Soon to iOS
+                <span class="eyebrow-dot sage"></span>
+                Available on iPhone
               </span>
             </div>
             <h1>Stay close to the people who matter.</h1>
@@ -51,12 +51,12 @@
               Kinship is a calm, private personal CRM and memory companion for iPhone. Keep up with your inner circle, remember gift ideas and little details, prepare before plans, and reflect after hangouts and dates—100% on-device.
             </p>
             <div class="hero-actions">
-              <span class="btn btn-disabled" aria-disabled="true">
+              <a class="btn btn-primary" href="https://apps.apple.com/app/id6850522495" onclick="openAppStore('6850522495'); return false;" target="_blank" rel="noopener">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
                 </svg>
-                Coming Soon on the App Store
-              </span>
+                Download on the App Store
+              </a>
               <a class="btn btn-outline" href="kinship-privacy.html">Privacy Policy</a>
             </div>
           </div>
@@ -170,7 +170,7 @@
       <div class="footer-grid">
         <div class="footer-col">
           <div class="footer-brand-title">Kinship</div>
-          <p>Your private relationship &amp; memory companion—coming soon to iOS from Stony Ground Studios.</p>
+          <p>Your private relationship &amp; memory companion—available now on iOS from Stony Ground Studios.</p>
         </div>
 
         <div class="footer-col">
@@ -204,5 +204,16 @@
       </div>
     </div>
   </footer>
+  <script>
+    function openAppStore(appId) {
+      var itms = 'itms-apps://apps.apple.com/app/id' + appId;
+      var https = 'https://apps.apple.com/app/id' + appId;
+      var now = Date.now();
+      window.location = itms;
+      setTimeout(function() {
+        if (Date.now() - now < 1500) window.location = https;
+      }, 800);
+    }
+  </script>
 </body>
 </html>
