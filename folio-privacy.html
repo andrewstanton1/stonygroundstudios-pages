@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Folio Privacy Policy — Stony Ground Studios" />
+  <title>Folio Privacy Policy — Stony Ground Studios</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#1E1B18" />
+          <ellipse cx="32" cy="46" rx="20" ry="7" fill="#D9D0C1" />
+          <ellipse cx="32" cy="34" rx="14" ry="6" fill="#C45B3E" />
+          <ellipse cx="32" cy="22" rx="8.5" ry="4.5" fill="#F6F3EC" />
+        </svg>
+        <span>Stony Ground Studios</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="sipus.html">SipUs</a>
+        <a class="nav-link" href="kinship.html">Kinship</a>
+        <a class="nav-link" href="folio.html">Folio</a>
+        <a class="nav-link" href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc-wrap">
+    <a class="doc-back" href="folio.html">&larr; Back to Folio</a>
+
+    <article class="doc-card">
+      <h1>Folio Privacy Policy</h1>
+      <p class="doc-meta">Effective Date: January 2027 &middot; Developer: Andrew Stanton (Stony Ground Studios)</p>
+
+      <div class="doc-summary">
+        <strong>Short version:</strong> Folio does not operate a user database and never collects, sells, or stores your analytics, tokens, or personal data on developer servers. All connected channel data and OAuth tokens stay directly on your iPhone.
+      </div>
+
+      <section class="doc-section">
+        <h2>1. Data Accessed Through Connected Platforms</h2>
+        <p>When you explicitly sign in and connect a creator account in Folio, the app requests only the permissions needed to display your analytics and let you manage comments:</p>
+        <ul>
+          <li><strong>YouTube (Google OAuth):</strong> Channel profile, subscriber count, daily analytics (views, likes, watch time, retention), recent uploads, and viewer comments/replies.</li>
+          <li><strong>Instagram &amp; Facebook (Meta OAuth):</strong> Connected Instagram Business/Creator accounts and Facebook Pages, follower counts, posts/Reels performance, and viewer comments/replies.</li>
+          <li><strong>TikTok (TikTok Login Kit &amp; Display API):</strong> Profile display name, avatar, follower/like statistics, and video performance metrics (views, likes, comments, shares).</li>
+        </ul>
+      </section>
+
+      <section class="doc-section">
+        <h2>2. On-Device Storage &amp; Keychain Security</h2>
+        <p>All synced analytics, channel metadata, comments, custom RPM settings, production costs, and private video notes are stored locally on your iPhone using Apple's SwiftData framework. OAuth access and refresh tokens are encrypted in your device's iOS Keychain.</p>
+        <p>For platforms that require a server-side OAuth code exchange (Meta and TikTok), Folio uses a minimal, stateless OAuth relay that exchanges your authorization code and returns the token directly to your device without logging, persisting, or retaining any tokens or user data.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>3. Platform API Compliance</h2>
+        <p>Folio's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Data obtained from YouTube, Meta, and TikTok is used solely to display your creator metrics and perform actions you explicitly initiate (such as replying to a comment).</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>4. No Analytics, No Ads, No Third-Party SDKs</h2>
+        <p>Folio contains zero third-party analytics, advertising, or tracking SDKs. We do not track you across apps or websites, and we never sell or share user data with third parties or AI/ML models.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>5. Disconnecting Accounts &amp; Data Deletion</h2>
+        <p>You can disconnect any channel at any time in <strong>Channels</strong> (which immediately removes its OAuth token from your Keychain and deletes its local metrics from your device), or delete the app to erase all stored data. You may also revoke Folio's access directly in your Google, Meta, or TikTok account security settings.</p>
+      </section>
+
+      <section class="doc-section">
+        <h2>6. Contact &amp; Support</h2>
+        <p>Questions, privacy requests, or support inquiries? Email <a href="mailto:support@stonygroundstudios.com">support@stonygroundstudios.com</a>.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 Stony Ground Studios. All rights reserved.</span>
+        <span><a href="folio.html">Folio</a> &middot; <a href="index.html">Studio Home</a> &middot; <a href="terms.html">Terms</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
